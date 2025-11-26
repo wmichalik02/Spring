@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Dane osoby</title>
+</head>
+<body>
+    <h1>Dane wybranej osoby</h1>
+
+    <p><strong>Imię:</strong> <span th:text="${person.firstName}"></span></p>
+    <p><strong>Nazwisko:</strong> <span th:text="${person.familyName}"></span></p>
+
+    <a th:href="@{/people}">Powrót do listy</a>
+</body>
+
+</html>

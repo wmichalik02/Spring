@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista osób</title>
+</head>
+<body>
+    <h1>Lista osób</h1>
+
+    <ul>
+        <li th:each="person, iter :  ${people}">
+            <a th:href="@{/people/{index}(index=${iter.index})}"
+            th:text="${person.firstName + ' ' + person.familyName}">
+            </a>
+        </li>
+    </ul>
+    <a href="/people/add">Dodaj nową osobę</a>
+</body>
+
+</html>
